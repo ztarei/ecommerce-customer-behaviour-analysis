@@ -1,0 +1,351 @@
+customer_id,segment,churn_risk,membership_type,total_spend,discount_applied,days_since_last_purchase,recommended_discount,rationale
+CUST0001,Loyal Customers,Medium Risk,Silver,949.88,True,34,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0002,Lost Customers,High Risk,Gold,258.68,True,89,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0003,Potential,Medium Risk,Silver,575.63,True,37,10–15%,Incentivise repeat purchase to build loyalty
+CUST0004,At Risk,Active,Gold,619.51,False,13,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0005,Champions,Active,Gold,1498.76,False,21,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0006,Champions,Medium Risk,Bronze,1110.43,False,31,10–15%,High-value win-back; strongly ROI positive
+CUST0007,Champions,Active,Silver,1360.31,False,18,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0008,Lost Customers,Medium Risk,Bronze,220.58,False,34,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0009,At Risk,High Risk,Silver,491.95,False,48,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0010,Potential,Medium Risk,Bronze,451.0,False,41,10–15%,Incentivise repeat purchase to build loyalty
+CUST0011,Champions,Active,Bronze,1424.21,True,18,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0012,Lost Customers,Medium Risk,Silver,395.23,True,41,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0013,Potential,Medium Risk,Silver,507.31,True,41,10–15%,Incentivise repeat purchase to build loyalty
+CUST0014,Loyal Customers,Medium Risk,Silver,767.11,True,39,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0015,Champions,High Risk,Silver,1152.81,False,73,10–15%,High-value win-back; strongly ROI positive
+CUST0016,Champions,Active,Bronze,1342.55,False,3,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0017,Loyal Customers,High Risk,Bronze,695.51,True,78,10–20%,Prevent defection of established customers
+CUST0018,At Risk,High Risk,Bronze,344.19,True,66,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0019,Loyal Customers,Active,Gold,741.85,False,11,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0020,Loyal Customers,Active,Bronze,714.9,False,21,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0021,At Risk,Active,Bronze,418.52,True,20,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0022,Champions,Active,Gold,1040.16,False,23,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0023,Loyal Customers,Active,Gold,616.84,True,21,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0024,Loyal Customers,Medium Risk,Bronze,607.15,True,36,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0025,At Risk,Active,Silver,695.09,False,4,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0026,Potential,Active,Bronze,371.11,False,2,10–15%,Incentivise repeat purchase to build loyalty
+CUST0027,Champions,High Risk,Gold,1130.6,True,50,10–15%,High-value win-back; strongly ROI positive
+CUST0028,At Risk,Active,Bronze,571.86,False,16,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0029,At Risk,High Risk,Gold,387.3,False,56,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0030,Champions,Active,Gold,1469.98,False,18,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0031,At Risk,Active,Gold,614.54,False,8,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0032,Champions,Medium Risk,Bronze,953.65,False,39,10–15%,High-value win-back; strongly ROI positive
+CUST0033,Champions,Medium Risk,Bronze,1150.55,False,34,10–15%,High-value win-back; strongly ROI positive
+CUST0034,Lost Customers,High Risk,Silver,363.74,False,78,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0035,Lost Customers,Medium Risk,Silver,383.42,True,40,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0036,Potential,High Risk,Bronze,386.96,True,61,10–15%,Incentivise repeat purchase to build loyalty
+CUST0037,Loyal Customers,Active,Silver,845.36,True,6,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0038,Champions,Active,Bronze,1000.22,False,10,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0039,Potential,High Risk,Silver,596.47,True,80,10–15%,Incentivise repeat purchase to build loyalty
+CUST0040,Loyal Customers,High Risk,Silver,692.67,False,85,10–20%,Prevent defection of established customers
+CUST0041,Champions,High Risk,Silver,1465.64,False,73,10–15%,High-value win-back; strongly ROI positive
+CUST0042,At Risk,Medium Risk,Silver,559.86,True,44,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0043,Champions,Active,Bronze,1264.64,False,9,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0044,Lost Customers,High Risk,Silver,253.81,True,54,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0045,Loyal Customers,Active,Gold,692.27,False,24,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0046,Potential,High Risk,Bronze,270.61,True,46,10–15%,Incentivise repeat purchase to build loyalty
+CUST0047,Loyal Customers,High Risk,Silver,688.19,False,53,10–20%,Prevent defection of established customers
+CUST0048,At Risk,Medium Risk,Silver,374.58,False,43,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0049,At Risk,High Risk,Bronze,611.83,False,48,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0050,Champions,High Risk,Silver,1110.08,False,49,10–15%,High-value win-back; strongly ROI positive
+CUST0051,Lost Customers,Active,Gold,117.35,False,16,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0052,Potential,High Risk,Bronze,587.64,False,83,10–15%,Incentivise repeat purchase to build loyalty
+CUST0053,Lost Customers,Medium Risk,Silver,365.14,False,33,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0054,Lost Customers,High Risk,Silver,378.33,False,66,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0055,At Risk,Active,Gold,697.96,True,18,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0056,Lost Customers,High Risk,Bronze,152.17,False,59,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0057,Champions,Active,Silver,1137.75,False,28,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0058,Champions,Active,Silver,1354.94,False,8,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0059,Champions,High Risk,Bronze,1317.61,True,62,10–15%,High-value win-back; strongly ROI positive
+CUST0060,Loyal Customers,Active,Bronze,661.56,False,28,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0061,Loyal Customers,Active,Gold,926.33,True,11,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0062,Loyal Customers,High Risk,Silver,689.78,False,80,10–20%,Prevent defection of established customers
+CUST0063,Potential,High Risk,Gold,289.53,True,58,10–15%,Incentivise repeat purchase to build loyalty
+CUST0064,Loyal Customers,Medium Risk,Bronze,814.79,False,35,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0065,Loyal Customers,Medium Risk,Gold,837.18,False,34,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0066,At Risk,Medium Risk,Silver,532.03,True,36,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0067,Champions,Active,Bronze,954.89,False,8,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0068,Potential,Active,Bronze,550.98,True,17,10–15%,Incentivise repeat purchase to build loyalty
+CUST0069,Champions,Medium Risk,Silver,1059.36,False,44,10–15%,High-value win-back; strongly ROI positive
+CUST0070,Lost Customers,High Risk,Bronze,138.85,False,72,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0071,Potential,High Risk,Gold,555.5,False,79,10–15%,Incentivise repeat purchase to build loyalty
+CUST0072,Champions,High Risk,Bronze,1473.39,False,83,10–15%,High-value win-back; strongly ROI positive
+CUST0073,Champions,Active,Gold,1417.28,False,24,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0074,Potential,Medium Risk,Silver,523.81,True,31,10–15%,Incentivise repeat purchase to build loyalty
+CUST0075,Potential,Active,Bronze,462.1,True,19,10–15%,Incentivise repeat purchase to build loyalty
+CUST0076,Potential,Medium Risk,Gold,420.34,False,39,10–15%,Incentivise repeat purchase to build loyalty
+CUST0077,Potential,Medium Risk,Gold,234.79,False,34,10–15%,Incentivise repeat purchase to build loyalty
+CUST0078,Champions,High Risk,Bronze,1145.07,False,75,10–15%,High-value win-back; strongly ROI positive
+CUST0079,Loyal Customers,Active,Bronze,749.08,False,23,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0080,Champions,Active,Silver,1055.85,True,5,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0081,Lost Customers,Active,Bronze,317.03,False,8,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0082,At Risk,High Risk,Silver,498.35,True,85,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0083,Loyal Customers,Medium Risk,Silver,632.42,False,42,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0084,Champions,Active,Silver,1032.11,True,25,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0085,Loyal Customers,Active,Gold,873.3,True,23,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0086,Loyal Customers,Medium Risk,Bronze,630.45,True,34,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0087,Potential,Active,Silver,540.48,True,1,10–15%,Incentivise repeat purchase to build loyalty
+CUST0088,At Risk,High Risk,Silver,498.06,False,67,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0089,Lost Customers,Medium Risk,Silver,244.18,True,34,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0090,At Risk,Active,Bronze,536.96,True,24,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0091,Champions,Active,Gold,1394.81,True,3,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0092,Potential,High Risk,Silver,339.12,True,64,10–15%,Incentivise repeat purchase to build loyalty
+CUST0093,Potential,Active,Silver,471.21,True,17,10–15%,Incentivise repeat purchase to build loyalty
+CUST0094,At Risk,Active,Silver,526.29,True,5,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0095,Potential,High Risk,Gold,306.81,False,65,10–15%,Incentivise repeat purchase to build loyalty
+CUST0096,At Risk,High Risk,Bronze,651.45,False,52,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0097,At Risk,High Risk,Bronze,618.97,False,59,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0098,Loyal Customers,High Risk,Silver,863.38,False,54,10–20%,Prevent defection of established customers
+CUST0099,Champions,Active,Bronze,1410.35,True,14,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0100,Champions,Active,Bronze,1420.38,False,4,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0101,Champions,High Risk,Bronze,1325.02,False,83,10–15%,High-value win-back; strongly ROI positive
+CUST0102,At Risk,Medium Risk,Gold,634.81,False,44,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0103,Loyal Customers,Medium Risk,Silver,878.99,True,38,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0104,At Risk,High Risk,Silver,572.06,True,62,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0105,Lost Customers,Active,Silver,285.58,True,7,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0106,Loyal Customers,Medium Risk,Bronze,901.09,True,40,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0107,Loyal Customers,Active,Bronze,663.44,False,28,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0108,Potential,Medium Risk,Bronze,552.35,False,43,10–15%,Incentivise repeat purchase to build loyalty
+CUST0109,Loyal Customers,Active,Silver,948.74,False,11,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0110,Champions,Active,Gold,917.55,False,26,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0111,Loyal Customers,Active,Bronze,930.33,False,5,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0112,Champions,Medium Risk,Bronze,977.32,False,43,10–15%,High-value win-back; strongly ROI positive
+CUST0113,Lost Customers,Medium Risk,Gold,200.54,False,34,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0114,Potential,Medium Risk,Bronze,497.4,True,38,10–15%,Incentivise repeat purchase to build loyalty
+CUST0115,At Risk,High Risk,Bronze,364.3,True,86,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0116,Lost Customers,Active,Silver,345.39,True,6,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0117,Potential,Active,Silver,532.85,False,15,10–15%,Incentivise repeat purchase to build loyalty
+CUST0118,Champions,High Risk,Silver,1204.48,False,73,10–15%,High-value win-back; strongly ROI positive
+CUST0119,Lost Customers,Active,Gold,101.92,True,28,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0120,At Risk,High Risk,Silver,414.82,False,47,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0121,Potential,Active,Bronze,446.77,True,8,10–15%,Incentivise repeat purchase to build loyalty
+CUST0122,Lost Customers,High Risk,Gold,394.36,False,67,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0123,Loyal Customers,Active,Silver,852.73,True,25,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0124,Champions,High Risk,Silver,1055.88,True,61,10–15%,High-value win-back; strongly ROI positive
+CUST0125,Loyal Customers,Medium Risk,Silver,853.6,False,41,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0126,Loyal Customers,High Risk,Bronze,815.99,True,75,10–20%,Prevent defection of established customers
+CUST0127,Potential,Active,Silver,511.94,True,18,10–15%,Incentivise repeat purchase to build loyalty
+CUST0128,Lost Customers,Medium Risk,Silver,132.09,True,32,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0129,Champions,High Risk,Bronze,1356.62,False,56,10–15%,High-value win-back; strongly ROI positive
+CUST0130,At Risk,Medium Risk,Silver,516.51,False,41,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0131,Loyal Customers,Medium Risk,Gold,985.2,True,34,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0132,Loyal Customers,Medium Risk,Silver,736.75,False,38,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0133,Champions,Medium Risk,Gold,1279.57,False,37,10–15%,High-value win-back; strongly ROI positive
+CUST0134,Loyal Customers,Medium Risk,Gold,972.81,True,35,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0135,Lost Customers,Medium Risk,Silver,130.75,True,40,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0136,Loyal Customers,High Risk,Silver,974.89,True,89,10–20%,Prevent defection of established customers
+CUST0137,At Risk,Active,Bronze,575.15,True,23,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0138,Potential,Active,Silver,227.13,False,18,10–15%,Incentivise repeat purchase to build loyalty
+CUST0139,Loyal Customers,High Risk,Silver,720.39,True,54,10–20%,Prevent defection of established customers
+CUST0140,Lost Customers,High Risk,Silver,312.45,False,49,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0141,Lost Customers,Medium Risk,Gold,120.21,False,35,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0142,Loyal Customers,Medium Risk,Bronze,832.87,True,40,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0143,At Risk,Active,Gold,438.35,False,27,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0144,Loyal Customers,Active,Bronze,848.37,True,8,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0145,Loyal Customers,Medium Risk,Gold,618.3,False,35,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0146,Champions,Active,Silver,1422.92,False,22,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0147,At Risk,Medium Risk,Gold,689.4,False,37,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0148,At Risk,Active,Bronze,687.55,False,21,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0149,Champions,High Risk,Silver,1349.79,True,85,10–15%,High-value win-back; strongly ROI positive
+CUST0150,Loyal Customers,High Risk,Silver,652.03,False,57,10–20%,Prevent defection of established customers
+CUST0151,Lost Customers,Medium Risk,Gold,327.48,False,31,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0152,Loyal Customers,Medium Risk,Bronze,609.83,False,33,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0153,Champions,Active,Gold,913.27,False,10,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0154,At Risk,High Risk,Bronze,429.44,False,64,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0155,Lost Customers,Medium Risk,Gold,246.59,True,35,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0156,Loyal Customers,Active,Gold,908.16,True,8,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0157,Potential,High Risk,Gold,473.32,False,67,10–15%,Incentivise repeat purchase to build loyalty
+CUST0158,Potential,High Risk,Silver,378.36,True,85,10–15%,Incentivise repeat purchase to build loyalty
+CUST0159,Loyal Customers,High Risk,Silver,709.45,False,66,10–20%,Prevent defection of established customers
+CUST0160,Potential,Medium Risk,Gold,598.85,False,31,10–15%,Incentivise repeat purchase to build loyalty
+CUST0161,Loyal Customers,Medium Risk,Bronze,770.47,True,32,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0162,At Risk,Medium Risk,Silver,480.55,True,35,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0163,At Risk,High Risk,Silver,365.45,False,49,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0164,At Risk,High Risk,Silver,617.92,True,52,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0165,Champions,Active,Silver,1316.21,False,26,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0166,Potential,Active,Silver,288.31,True,25,10–15%,Incentivise repeat purchase to build loyalty
+CUST0167,Loyal Customers,Active,Gold,632.95,False,18,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0168,Champions,High Risk,Gold,1308.3,True,67,10–15%,High-value win-back; strongly ROI positive
+CUST0169,Champions,High Risk,Bronze,1292.71,False,57,10–15%,High-value win-back; strongly ROI positive
+CUST0170,At Risk,Active,Bronze,409.3,False,20,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0171,Potential,Medium Risk,Silver,580.35,False,38,10–15%,Incentivise repeat purchase to build loyalty
+CUST0172,Champions,Active,Silver,990.63,True,12,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0173,At Risk,High Risk,Silver,472.93,False,47,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0174,Loyal Customers,High Risk,Silver,977.45,False,69,10–20%,Prevent defection of established customers
+CUST0175,At Risk,High Risk,Gold,467.89,True,79,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0176,Champions,Medium Risk,Gold,1283.12,True,40,10–15%,High-value win-back; strongly ROI positive
+CUST0177,Potential,Medium Risk,Bronze,359.04,True,41,10–15%,Incentivise repeat purchase to build loyalty
+CUST0178,Loyal Customers,Active,Bronze,709.69,False,3,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0179,Lost Customers,Active,Gold,395.19,False,26,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0180,Champions,High Risk,Gold,1145.6,False,68,10–15%,High-value win-back; strongly ROI positive
+CUST0181,Loyal Customers,High Risk,Gold,957.64,True,83,10–20%,Prevent defection of established customers
+CUST0182,Champions,High Risk,Bronze,1037.97,True,51,10–15%,High-value win-back; strongly ROI positive
+CUST0183,Lost Customers,High Risk,Gold,163.93,False,67,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0184,Lost Customers,Medium Risk,Gold,109.34,False,36,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0185,Loyal Customers,High Risk,Bronze,860.67,False,63,10–20%,Prevent defection of established customers
+CUST0186,Potential,High Risk,Gold,347.41,True,62,10–15%,Incentivise repeat purchase to build loyalty
+CUST0187,Potential,High Risk,Bronze,545.74,False,57,10–15%,Incentivise repeat purchase to build loyalty
+CUST0188,At Risk,Active,Gold,489.28,True,13,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0189,At Risk,Medium Risk,Gold,687.28,True,40,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0190,Loyal Customers,Active,Gold,674.21,False,8,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0191,Champions,High Risk,Bronze,1421.17,False,53,10–15%,High-value win-back; strongly ROI positive
+CUST0192,Lost Customers,Medium Risk,Bronze,332.98,False,32,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0193,Lost Customers,Active,Bronze,331.28,True,14,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0194,At Risk,Medium Risk,Silver,637.91,True,39,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0195,Loyal Customers,Medium Risk,Bronze,904.41,False,32,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0196,Loyal Customers,Active,Gold,850.49,False,12,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0197,Potential,Active,Silver,252.5,True,11,10–15%,Incentivise repeat purchase to build loyalty
+CUST0198,Lost Customers,Medium Risk,Bronze,109.76,True,33,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0199,Lost Customers,Medium Risk,Gold,376.25,True,43,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0200,Potential,High Risk,Gold,446.66,False,65,10–15%,Incentivise repeat purchase to build loyalty
+CUST0201,At Risk,Medium Risk,Gold,618.61,True,36,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0202,Champions,High Risk,Gold,1188.91,True,83,10–15%,High-value win-back; strongly ROI positive
+CUST0203,Champions,Medium Risk,Gold,970.38,True,38,10–15%,High-value win-back; strongly ROI positive
+CUST0204,Lost Customers,Medium Risk,Silver,137.56,True,38,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0205,At Risk,High Risk,Silver,574.23,True,65,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0206,Champions,Medium Risk,Bronze,1158.18,False,42,10–15%,High-value win-back; strongly ROI positive
+CUST0207,Champions,Active,Bronze,1020.31,True,2,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0208,Potential,Active,Silver,396.64,False,29,10–15%,Incentivise repeat purchase to build loyalty
+CUST0209,Champions,High Risk,Silver,938.53,True,66,10–15%,High-value win-back; strongly ROI positive
+CUST0210,Champions,Medium Risk,Silver,1249.18,False,33,10–15%,High-value win-back; strongly ROI positive
+CUST0211,At Risk,Medium Risk,Silver,407.6,False,31,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0212,Potential,Active,Silver,519.02,False,27,10–15%,Incentivise repeat purchase to build loyalty
+CUST0213,Potential,Active,Silver,324.14,False,18,10–15%,Incentivise repeat purchase to build loyalty
+CUST0214,Loyal Customers,Active,Silver,782.09,True,15,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0215,Potential,Active,Silver,204.65,True,19,10–15%,Incentivise repeat purchase to build loyalty
+CUST0216,Loyal Customers,Medium Risk,Silver,628.98,False,34,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0217,Loyal Customers,Active,Silver,757.0,False,24,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0218,Potential,Medium Risk,Bronze,391.98,False,34,10–15%,Incentivise repeat purchase to build loyalty
+CUST0219,At Risk,High Risk,Bronze,540.01,False,66,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0220,Potential,Active,Gold,316.67,False,22,10–15%,Incentivise repeat purchase to build loyalty
+CUST0221,Potential,Medium Risk,Bronze,477.99,False,38,10–15%,Incentivise repeat purchase to build loyalty
+CUST0222,At Risk,High Risk,Silver,644.05,True,84,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0223,Champions,Active,Bronze,1367.91,False,29,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0224,Loyal Customers,Medium Risk,Bronze,615.85,False,34,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0225,Loyal Customers,High Risk,Silver,792.2,True,64,10–20%,Prevent defection of established customers
+CUST0226,Loyal Customers,High Risk,Gold,641.97,False,56,10–20%,Prevent defection of established customers
+CUST0227,Lost Customers,Active,Silver,172.61,True,22,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0228,Loyal Customers,High Risk,Silver,994.67,False,46,10–20%,Prevent defection of established customers
+CUST0229,Lost Customers,Medium Risk,Silver,142.75,True,39,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0230,At Risk,Active,Silver,499.56,False,29,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0231,Potential,Medium Risk,Gold,447.26,False,40,10–15%,Incentivise repeat purchase to build loyalty
+CUST0232,At Risk,High Risk,Bronze,580.99,True,57,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0233,At Risk,Medium Risk,Bronze,523.86,False,40,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0234,At Risk,Active,Silver,303.91,False,25,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0235,Champions,Medium Risk,Gold,1095.88,False,32,10–15%,High-value win-back; strongly ROI positive
+CUST0236,Potential,Active,Silver,407.08,True,15,10–15%,Incentivise repeat purchase to build loyalty
+CUST0237,Loyal Customers,Active,Gold,635.15,True,8,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0238,Champions,Active,Bronze,1110.38,True,10,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0239,At Risk,Active,Gold,313.28,False,26,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0240,Champions,Active,Silver,947.15,False,16,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0241,Lost Customers,Active,Silver,219.08,False,8,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0242,Lost Customers,Medium Risk,Silver,139.81,False,31,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0243,Lost Customers,Active,Bronze,270.26,False,12,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0244,Loyal Customers,Active,Bronze,875.79,False,5,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0245,Champions,High Risk,Gold,1380.35,True,75,10–15%,High-value win-back; strongly ROI positive
+CUST0246,Lost Customers,Medium Risk,Gold,160.05,False,36,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0247,Loyal Customers,Medium Risk,Gold,666.99,True,37,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0248,Lost Customers,Active,Bronze,131.37,False,8,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0249,Lost Customers,Active,Bronze,290.93,False,3,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0250,Lost Customers,Active,Silver,311.94,False,10,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0251,Loyal Customers,Active,Silver,612.63,True,2,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0252,Loyal Customers,Active,Bronze,974.48,True,11,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0253,Lost Customers,Active,Gold,115.59,True,25,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0254,Loyal Customers,Active,Bronze,816.52,True,10,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0255,Champions,Active,Silver,1325.44,True,21,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0256,At Risk,Medium Risk,Silver,648.39,False,33,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0257,Lost Customers,Active,Silver,314.23,False,7,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0258,Potential,Active,Gold,520.69,True,27,10–15%,Incentivise repeat purchase to build loyalty
+CUST0259,At Risk,Medium Risk,Gold,435.78,True,42,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0260,Champions,Medium Risk,Bronze,1388.9,True,40,10–15%,High-value win-back; strongly ROI positive
+CUST0261,At Risk,Active,Gold,332.05,False,9,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0262,Lost Customers,High Risk,Silver,368.44,False,57,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0263,Champions,Medium Risk,Gold,1228.56,False,42,10–15%,High-value win-back; strongly ROI positive
+CUST0264,At Risk,Active,Silver,626.92,False,9,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0265,Lost Customers,High Risk,Silver,235.7,False,84,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0266,Potential,High Risk,Silver,457.43,False,47,10–15%,Incentivise repeat purchase to build loyalty
+CUST0267,Potential,Active,Bronze,410.56,True,22,10–15%,Incentivise repeat purchase to build loyalty
+CUST0268,Potential,Active,Silver,492.64,False,10,10–15%,Incentivise repeat purchase to build loyalty
+CUST0269,Loyal Customers,High Risk,Silver,632.65,True,55,10–20%,Prevent defection of established customers
+CUST0270,Loyal Customers,Medium Risk,Silver,624.14,False,37,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0271,Potential,Active,Bronze,298.84,True,22,10–15%,Incentivise repeat purchase to build loyalty
+CUST0272,Potential,Active,Bronze,263.82,False,12,10–15%,Incentivise repeat purchase to build loyalty
+CUST0273,Lost Customers,Active,Bronze,361.54,False,17,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0274,Lost Customers,Medium Risk,Gold,165.76,False,32,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0275,At Risk,Medium Risk,Gold,690.35,False,40,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0276,At Risk,Active,Silver,434.76,True,25,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0277,Potential,Medium Risk,Silver,272.85,True,34,10–15%,Incentivise repeat purchase to build loyalty
+CUST0278,At Risk,Medium Risk,Gold,615.88,True,36,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0279,Potential,Active,Silver,463.48,True,25,10–15%,Incentivise repeat purchase to build loyalty
+CUST0280,Potential,Active,Silver,399.28,False,20,10–15%,Incentivise repeat purchase to build loyalty
+CUST0281,Lost Customers,Medium Risk,Silver,266.61,True,37,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0282,Loyal Customers,High Risk,Bronze,887.68,False,72,10–20%,Prevent defection of established customers
+CUST0283,Loyal Customers,Medium Risk,Gold,691.38,False,43,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0284,Champions,Medium Risk,Gold,1497.8,False,33,10–15%,High-value win-back; strongly ROI positive
+CUST0285,At Risk,Active,Bronze,689.92,True,6,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0286,Champions,Medium Risk,Silver,1290.2,False,32,10–15%,High-value win-back; strongly ROI positive
+CUST0287,At Risk,Medium Risk,Bronze,379.82,False,41,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0288,At Risk,Active,Silver,572.09,False,5,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0289,Loyal Customers,Active,Gold,628.88,False,26,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0290,At Risk,Active,Bronze,312.26,False,4,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0291,Champions,Active,Bronze,1054.61,True,15,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0292,Champions,Active,Bronze,1177.57,False,29,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0293,Potential,Active,Silver,547.31,True,4,10–15%,Incentivise repeat purchase to build loyalty
+CUST0294,Loyal Customers,Active,Silver,890.87,True,20,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0295,Champions,Active,Silver,1345.62,True,10,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0296,At Risk,High Risk,Gold,470.2,True,46,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0297,Potential,Medium Risk,Bronze,338.37,True,41,10–15%,Incentivise repeat purchase to build loyalty
+CUST0298,Loyal Customers,Medium Risk,Gold,748.42,True,35,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0299,At Risk,High Risk,Bronze,695.06,False,82,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0300,Champions,Medium Risk,Silver,924.07,False,44,10–15%,High-value win-back; strongly ROI positive
+CUST0301,Champions,Active,Gold,1420.22,False,6,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0302,At Risk,Medium Risk,Silver,531.47,True,44,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0303,At Risk,Medium Risk,Bronze,475.45,True,36,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0304,At Risk,Medium Risk,Bronze,590.1,False,33,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0305,Potential,Medium Risk,Bronze,394.67,True,39,10–15%,Incentivise repeat purchase to build loyalty
+CUST0306,Lost Customers,Active,Bronze,362.03,True,21,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0307,At Risk,Active,Bronze,660.28,False,10,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0308,Loyal Customers,Active,Bronze,768.69,True,6,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0309,Potential,Medium Risk,Gold,310.73,False,37,10–15%,Incentivise repeat purchase to build loyalty
+CUST0310,Loyal Customers,Medium Risk,Silver,836.94,False,31,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0311,Loyal Customers,Active,Gold,964.95,True,28,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0312,Champions,High Risk,Bronze,1026.4,True,54,10–15%,High-value win-back; strongly ROI positive
+CUST0313,Champions,Medium Risk,Bronze,1273.78,False,35,10–15%,High-value win-back; strongly ROI positive
+CUST0314,Lost Customers,Active,Gold,289.47,False,20,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0315,Potential,Active,Bronze,493.25,True,17,10–15%,Incentivise repeat purchase to build loyalty
+CUST0316,Potential,Active,Bronze,252.63,False,23,10–15%,Incentivise repeat purchase to build loyalty
+CUST0317,Loyal Customers,Active,Gold,886.33,True,7,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0318,Champions,Active,Silver,1445.42,False,4,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0319,Champions,Active,Bronze,1007.81,False,29,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0320,Loyal Customers,Active,Gold,695.02,True,14,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0321,At Risk,Active,Bronze,688.56,True,3,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0322,Potential,High Risk,Silver,272.39,True,60,10–15%,Incentivise repeat purchase to build loyalty
+CUST0323,Potential,Active,Bronze,541.75,True,5,10–15%,Incentivise repeat purchase to build loyalty
+CUST0324,Loyal Customers,Medium Risk,Bronze,796.91,True,41,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0325,Lost Customers,Medium Risk,Bronze,174.17,False,35,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0326,Potential,High Risk,Silver,548.3,True,56,10–15%,Incentivise repeat purchase to build loyalty
+CUST0327,At Risk,Active,Bronze,478.12,False,20,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0328,At Risk,Active,Bronze,505.93,False,4,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0329,Loyal Customers,High Risk,Silver,743.69,False,78,10–20%,Prevent defection of established customers
+CUST0330,Loyal Customers,High Risk,Bronze,837.18,False,69,10–20%,Prevent defection of established customers
+CUST0331,Loyal Customers,High Risk,Gold,665.41,True,84,10–20%,Prevent defection of established customers
+CUST0332,Potential,Active,Silver,356.43,False,18,10–15%,Incentivise repeat purchase to build loyalty
+CUST0333,Champions,Active,Gold,1481.65,False,19,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0334,Champions,Medium Risk,Gold,1054.88,True,44,10–15%,High-value win-back; strongly ROI positive
+CUST0335,Champions,High Risk,Gold,1294.04,True,52,10–15%,High-value win-back; strongly ROI positive
+CUST0336,Champions,Medium Risk,Bronze,1095.11,False,35,10–15%,High-value win-back; strongly ROI positive
+CUST0337,Lost Customers,Medium Risk,Silver,332.04,True,33,20–25% or None,Deep re-activation offer or deprioritise spend
+CUST0338,Potential,Active,Bronze,252.35,True,14,10–15%,Incentivise repeat purchase to build loyalty
+CUST0339,At Risk,High Risk,Gold,687.93,True,46,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0340,Champions,Active,Silver,1172.27,True,22,0–5%,Already engaged; heavy discounting cheapens the brand
+CUST0341,At Risk,Active,Silver,394.42,False,24,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0342,At Risk,Medium Risk,Bronze,329.4,False,34,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0343,Champions,Medium Risk,Silver,1001.85,False,36,10–15%,High-value win-back; strongly ROI positive
+CUST0344,Loyal Customers,Active,Silver,807.91,True,26,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0345,Loyal Customers,Active,Bronze,734.8,True,6,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0346,At Risk,Medium Risk,Silver,631.55,False,33,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0347,At Risk,Active,Gold,472.36,True,4,15–20%,Most price-sensitive segment; discounts drive measurable uplift
+CUST0348,Champions,Medium Risk,Gold,1049.23,True,42,10–15%,High-value win-back; strongly ROI positive
+CUST0349,Loyal Customers,Active,Bronze,846.86,False,16,5–10%,Sustain engagement without unnecessary margin erosion
+CUST0350,At Risk,Medium Risk,Gold,582.71,True,41,15–20%,Most price-sensitive segment; discounts drive measurable uplift
